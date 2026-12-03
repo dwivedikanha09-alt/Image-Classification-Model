@@ -1,5 +1,5 @@
-
+tensorflow==2.21.0
+keras==3.13.2
 streamlit
-tensorflow-cpu==2.15.1
-numpy<2
-Pillow
+numpy
+pillow
